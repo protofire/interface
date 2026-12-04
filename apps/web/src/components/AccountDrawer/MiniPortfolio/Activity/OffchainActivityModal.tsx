@@ -224,7 +224,7 @@ export function OrderContent({
     <Column>
       <Row gap="md">
         <PortfolioLogo
-          chainId={amounts?.inputAmount.currency.chainId ?? UniverseChainId.Anime}
+          chainId={amounts?.inputAmount.currency.chainId ?? UniverseChainId.FlowMainnet}
           currencies={currencies}
           images={[logos?.inputLogo, logos?.outputLogo]}
         />

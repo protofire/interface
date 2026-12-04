@@ -113,7 +113,7 @@ export function Hero({ scrollToRef, transition }: HeroProps) {
             <Swap
               syncTabToUrl={false}
               hideHeader
-              chainId={initialInputCurrency?.chainId ?? UniverseChainId.Anime}
+              chainId={initialInputCurrency?.chainId ?? UniverseChainId.FlowMainnet}
               initialInputCurrency={initialInputCurrency}
               multichainUXEnabled={multichainUXEnabled}
             />

@@ -20,7 +20,7 @@ declare module 'wagmi' {
 
 export const wagmiConfig = createConfig({
   chains: [
-    UNIVERSE_CHAIN_INFO[UniverseChainId.Anime],
+    UNIVERSE_CHAIN_INFO[UniverseChainId.FlowMainnet],
     ...WEB_SUPPORTED_CHAIN_IDS.map((chainId) => UNIVERSE_CHAIN_INFO[chainId]),
   ],
   connectors: [

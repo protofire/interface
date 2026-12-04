@@ -419,7 +419,7 @@ export function useInitialCurrencyState(): {
   }, [parsedQs])
 
   const supportedChainId =
-    useSupportedChainId(parsedCurrencyState.chainId ?? chainId) ?? UniverseChainId.Anime
+    useSupportedChainId(parsedCurrencyState.chainId ?? chainId) ?? UniverseChainId.FlowMainnet
   const hasCurrencyQueryParams =
     parsedCurrencyState.inputCurrencyId || parsedCurrencyState.outputCurrencyId || parsedCurrencyState.chainId
 

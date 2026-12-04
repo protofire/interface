@@ -93,7 +93,6 @@ export type InterfaceChainId = UniverseChainId
 
 export const WEB_SUPPORTED_CHAIN_IDS: InterfaceChainId[] = isProdEnv() ? [
   UniverseChainId.AbstractMainnet,
-  UniverseChainId.Anime,
   UniverseChainId.SHAPE,
   UniverseChainId.FlowMainnet,
   UniverseChainId.BOB,
@@ -101,7 +100,6 @@ export const WEB_SUPPORTED_CHAIN_IDS: InterfaceChainId[] = isProdEnv() ? [
   UniverseChainId.FlowTestnet,
 ] : [
   UniverseChainId.AbstractMainnet,
-  UniverseChainId.Anime,
   UniverseChainId.SHAPE,
   UniverseChainId.FlowMainnet,
   UniverseChainId.BOB,

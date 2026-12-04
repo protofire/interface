@@ -41,7 +41,7 @@ const LogoContainer = styled.div`
  */
 export default function AssetLogo({
   currency,
-  chainId = UniverseChainId.Anime,
+  chainId = UniverseChainId.FlowMainnet,
   size = 24,
   style,
   loading,

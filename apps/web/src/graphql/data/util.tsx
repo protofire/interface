@@ -174,7 +174,7 @@ export function getTokenExploreURL({ tab, chain }: { tab: ExploreTab; chain: Cha
 function getInfoBaseURL(chainId?: UniverseChainId): string {
   return chainId && UNIVERSE_CHAIN_INFO[chainId]
     ? getInfoV3Link(chainId)
-    : UNIVERSE_CHAIN_INFO[UniverseChainId.Anime].infoLink
+    : UNIVERSE_CHAIN_INFO[UniverseChainId.FlowMainnet].infoLink
 }
 
 export function getTokenDetailsURL({
